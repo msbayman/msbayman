@@ -5,7 +5,7 @@
     </td>
     <td>
       <div align="center">
-        <h1>MIYAMOTO</h1>
+        <h1>0xMSB</h1>
         <sub>FULL-STACK DEVELOPER &nbsp;·&nbsp; BACKEND ENGINEER &nbsp;·&nbsp; DEVOPS</sub>
         <br />
         <br />
